@@ -7,3 +7,5 @@
 ## Мои навыки
 - Python
 - Git
+- C++
+- Javascript
